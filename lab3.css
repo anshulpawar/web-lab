@@ -1,0 +1,14 @@
+/* External CSS file: styles.css */
+
+body {
+    background: linear-gradient(to right, #ece9f8, #e0f6ff);
+}
+
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+form {
+    border-top: 5px solid #007bff;
+}
